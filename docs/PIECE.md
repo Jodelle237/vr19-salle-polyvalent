@@ -6,15 +6,15 @@ Un membre de la troupe de danse de l'établissement. La pièce virtuelle lui ser
 ## Le plan coté
 | Cote                           | Mesure (cm)       |
 |--------------------------------|-------------------|
-| longueur du sol                | 8m                |
-| largeur du sol                 | 7m                |
-| hauteur du plafond             |3,50m              |
-| largeur de la porte            | 1m                |
-| hauteur de la porte            | 2,10m             |
-| largeur de la fenêtre 1        | 1,50m             |
-| hauteur de la fenêtre 1        | 1,50m             |
-| hauteur du bas de la fenêtre 1 | 1m                |
-| (deux cotes de plus à ajouter) | 8m                |
+| longueur du sol                | à mesurer         |
+| largeur du sol                 | à mesurer         |
+| hauteur du plafond             | à mesurer         |
+| largeur de la porte            | à mesurer         |
+| hauteur de la porte            | à mesurer         |
+| largeur de la fenêtre 1        | à mesurer         |
+| hauteur de la fenêtre 1        | à mesurer         |
+| hauteur du bas de la fenêtre 1 | à mesurer         |
+| (deux cotes de plus à ajouter) | à mesurer         |
 
 ## Les photos
 À ajouter après la visite de la salle.
