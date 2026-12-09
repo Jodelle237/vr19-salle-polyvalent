@@ -1,4 +1,4 @@
 # Équipe
-- src/piece/ : Jodelle
+- src/piece/ : Freedy
 - src/interaction/ : jodelle
 - src/interface/ : Jodelle 
