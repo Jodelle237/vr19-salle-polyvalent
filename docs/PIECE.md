@@ -19,4 +19,8 @@ Mesures prises avec l'application Mesure de l'iPhone, en centimètres.
 | hauteur du vitrage coulissant du bas | 117         |
 | nombre de fenêtres                   | 2           |
 ## Les photos
-À ajouter après la visite de la salle.
+## Les photos
+![La porte de la salle 001](porte.jpeg)
+![Les fenêtres de la salle 001](fenetres.jpeg)
+![Le plafond de la salle 001](plafond.jpeg)
+![Le sol de la salle 001](sol.jpeg)
