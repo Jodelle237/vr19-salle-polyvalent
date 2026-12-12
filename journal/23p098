@@ -1,0 +1,23 @@
+# Journal de bord Freedy Steve TONG MEUFOKOU (23p098)
+
+Sujet : **VR-19 La salle polyvalente et la mise en place d'un spectacle**
+Binôme : Jodelle NJIOSSEU WANDJI (23p017)
+
+## Semaine 2 (du 7 au 13 décembre 2026) nous devons faire: Initialisation, rattrapage semaine 1 (S1) et démarrage de la S2.
+
+### 1. Ce que j'ai fait (et mes commits)
+- j'ai accepté  l'invitation sur le dépôt public `Jodelle237/vr19-salle-polyvalent` et vérifié  l'adresse Git (`git config user.email`).
+-complété les éléments Mise en place de la structure du dépôt (`README.md`, `EQUIPE.md`, `DECISIONS.md`, `MESURES.md`, `CREDITS.md`, `docs/PIECE.md`) fait par Jodelle précédement.
+- Relevé des cotes au mètre ruban de la salle polyvalente et début de la reconstruction à l'échelle 1.
+
+### 2. Ce qui a résisté (difficultés rencontrées)
+- Changement de sujet initial (passage de VR-05 à VR-19) et rattrapage du jalon 1 en parallèle du démarrage du jalon 2.
+- *(Ajoute ici un blocage technique réel que tu as rencontré : ex. prise de cotes dans la salle, configuration du simulateur NKXR, ou gestion des états par scène).*
+
+### 3. Ce que j'ai mesuré
+- **Dimensions de la salle  (avec l'appli Mesure du téléphone, en cm) : les détails complet sont dans `docs/PIECE.md`
+- **Temps d'image dans le simulateur (sur ma machine) :pas encorre fait......
+
+### 4. Ce que je fais ensuite (semaine prochaine  Jalon 3)
+- Finaliser le chargement et le déplacement des 5 objets de scène (éléments de décor et repères au sol).
+- Intégrer le panneau d'instructions lisible dans l'espace et placer le son dans la salle polyvalente.
