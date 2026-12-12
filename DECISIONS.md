@@ -1,6 +1,6 @@
 # Décisions d'architecture  VR-19 (Salle polyvalente)
 
-## Semaine 2 (7 – 13 décembre 2026)  Choix du mode de déplacement
+## Semaine 2 ( du 7 au 13 décembre 2026)  Choix du mode de déplacement
 
 ### 1. Le problème
 La salle polyvalente présente de grandes distances entre la zone de régie, le fond de salle (places du public) et le plateau scénique. L'utilisateur doit pouvoir :
