@@ -25,3 +25,11 @@ je retiens l'Option B (Téléportation par arc parabolique) comme mode de dépla
 ### 4. La raison
 Le critère prioritaire du projet est le confort d'utilisation pour une personne réelle qui découvrira l'application sans expérience préalable de la réalité virtuelle. La téléportation élimine le risque de nausée
 tout en offrant une rapidité optimale pour passer du plateau aux gradins afin de vérifier la visibilité des repères au sol.
+
+## Décision 3 : mode de déplacement dans la salle (écrite le 13 déc. 2026, semaine 2)
+- **Problème** : la personne servie n'a jamais mis de casque. Il faut qu'elle puisse visiter la salle sans avoir mal au cœur (cinétose), sans se perdre, et sans manette difficile à maîtriser.
+- **Option A, déplacement continu** : on avance avec un joystick, comme dans un jeu. Avantage : mouvement naturel et fluide. Inconvénient : risque de nausée pour un débutant, surtout avec un temps d'image instable.
+- **Option B, téléportation** : on vise un point au sol et on s'y place d'un coup. Avantage : très peu de nausée, simple à apprendre, facile à faire fonctionner dans le simulateur. Inconvénient : moins immersif.
+- **Choix** : B (téléportation).
+- **Raison** : le confort compte autant que la vitesse. La personne servie est novice en VR, donc éviter l'inconfort est prioritaire. La salle fait 877 cm de long : quelques points de téléportation suffisent à la parcourir. De plus, notre temps d'image n'est pas encore mesuré, ce qui rend le déplacement continu risqué.
+- **À revoir** : si le temps d'image mesuré est bon en S4, on pourra comparer avec le déplacement continu (extension possible).
