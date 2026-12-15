@@ -1,0 +1,6 @@
+# Format : NOM | CHEMIN_MESH | X Y Z (en metres) | ROT_Y (degres) | MARQUE_SOL (0/1)
+Praticable_Central assets/meshes/praticable.obj 0.00 0.00 -3.50 0.0 0
+Pupitre_Regie      assets/meshes/pupitre.obj    -2.20 0.00 -1.50 45.0 0
+Projecteur_Sol     assets/meshes/projecteur.obj 1.80 0.00 -4.00 -30.0 0
+Chaise_Scene       assets/meshes/chaise.obj     0.50 0.00 -2.80 15.0 0
+Marque_Role_A      assets/meshes/marque.obj     -0.80 0.01 -3.00 0.0 1
