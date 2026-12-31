@@ -4,7 +4,7 @@
 Un membre de la troupe de danse de l'établissement (hors de la classe), à qui la pièce virtuelle sert à repérer l'espace à l'avance et à placer les marques au sol avant les répétitions.
 
 ## Le plan coté
-Mesures prises  avec l'application Mesure de l'iPhone, en centimètres.
+Mesures prises avec l'application Mesure de l'iPhone, en centimètres.
 
 | Cote                                      | Mesure (cm) |
 |-------------------------------------------|-------------|
@@ -19,8 +19,18 @@ Mesures prises  avec l'application Mesure de l'iPhone, en centimètres.
 | hauteur du vitrage coulissant du bas      | 117         |
 | hauteur entre le haut des fenêtres et le plafond | 63   |
 
+La salle est reconstruite dans le simulateur avec 877 cm de longueur, 701 cm de largeur et 350 cm de hauteur.
+
+## Etat de la reconstruction
+
+- le sol, les murs latéraux, le mur du fond et le plafond sont visibles dans le simulateur ;
+- un mètre virtuel est posé dans la scène ;
+- les portes et fenêtres ne sont pas encore reproduites à leur forme exacte ;
+- les cotes doivent être vérifiées à 2 cm près ;
+- les photos servent de référence, mais elles ne remplacent pas les mesures réelles.
+
 ## Les photos
 ![La porte de la salle 001](porte.jpeg)
-![Les fenêtres de la salle 001](fenetres.jpeg)
+![Les fenêtres de la salle 001](fenetre.jpeg)
 ![Le plafond de la salle 001](plafond.jpeg)
 ![Le sol de la salle 001](sol.jpeg)

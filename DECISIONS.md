@@ -20,8 +20,7 @@ La salle polyvalente présente de grandes distances entre la zone de régie, le 
   * *Inconvénients :* Demande un léger temps d'adaptation de 30 secondes pour viser avec l'arc et impose d'empêcher la téléportation à travers les murs.
 
 ### 3. Le choix retenu
-je retiens l'Option B (Téléportation par arc parabolique) comme mode de déplacement principal, complétée par des **raccourcis de téléportation directe vers les 3 places du public** propres au sujet VR-19.
-@jodelle si tu es d'accord on continue...
+Nous retenons l'Option B (Téléportation par arc parabolique) comme mode de déplacement principal, complétée par des **raccourcis de téléportation directe vers les 3 places du public** propres au sujet VR-19.
 ### 4. La raison
 Le critère prioritaire du projet est le confort d'utilisation pour une personne réelle qui découvrira l'application sans expérience préalable de la réalité virtuelle. La téléportation élimine le risque de nausée
 tout en offrant une rapidité optimale pour passer du plateau aux gradins afin de vérifier la visibilité des repères au sol.
@@ -29,3 +28,9 @@ tout en offrant une rapidité optimale pour passer du plateau aux gradins afin d
 - **Choix** : B (téléportation).
 - **Raison** : le confort compte autant que la vitesse. La personne servie est novice en VR, donc éviter l'inconfort est prioritaire. La salle fait 877 cm de long : quelques points de téléportation suffisent à la parcourir. De plus, notre temps d'image n'est pas encore mesuré, ce qui rend le déplacement continu risqué.
 - **À revoir** : si le temps d'image mesuré est bon en S4, on pourra comparer avec le déplacement continu (extension possible).
+
+## Etat de l'implementation
+
+Le code actuel utilise une téléportation directe avec la touche `T` et trois positions. Ce n'est pas encore l'arc parabolique prévu dans la décision. La téléportation par arc avec prévisualisation au sol reste à faire.
+
+Le déplacement clavier sert actuellement à tester la saisie et le déplacement des objets. Il ne remplace pas le déplacement VR final.

@@ -74,10 +74,15 @@ foreach ($m in $modules) {
     $zip = Join-Path $temp $fichier
 
     Write-Host ("[{0}/{1}] {2} {3} : telechargement..." -f $n, $total, $m, $version)
-    Invoke-WebRequest -UseBasicParsing -Uri "$base/$tag/$fichier" -OutFile $zip
+    Invoke-WebRequest -UseBasicParsing -Uri "$base/$tag/$fichier" -OutFile $zip -TimeoutSec 600
 
     # Verification de la somme SHA256 publiee avec la release.
-    $sommes = (Invoke-WebRequest -UseBasicParsing -Uri "$base/$tag/SHA256SUMS.txt").Content -split "`n"
+    $reponseSommes = Invoke-WebRequest -UseBasicParsing -Uri "$base/$tag/SHA256SUMS.txt" -TimeoutSec 60
+    $contenuSommes = $reponseSommes.Content
+    if ($contenuSommes -is [byte[]]) {
+        $contenuSommes = [System.Text.Encoding]::UTF8.GetString($contenuSommes)
+    }
+    $sommes = $contenuSommes -split "`n"
     $attendu = $null
     foreach ($ligne in $sommes) {
         if ($ligne -match "^(?<hash>[0-9a-fA-F]{64})\s+\*?(?<nom>\S+)\s*$" -and $Matches["nom"] -eq $fichier) {
