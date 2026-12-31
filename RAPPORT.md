@@ -42,4 +42,4 @@ La mesure de Jodelle reste à faire.
 - Steve : installation des outils, workspace Jenga, R3D, simulateur, mesure du temps d'image, objets scène, déplacement et téléportation de test.
 - Jodelle : mesures, photos, documentation de la pièce et journal.
 
-La répartition finale doit être vérifiée avec les commits poussés.
+
